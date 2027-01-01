@@ -38,7 +38,7 @@ jobs:
         go-version: stable
         cache: false
     - name: Lint
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10
       with:
         # Pin the linter so new releases don't break CI unexpectedly
         version: v2.15
